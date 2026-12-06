@@ -11,5 +11,6 @@ Portal de los programas de diseño de muebles de Eloi A.A. para el alumnado.
 | Made-rebanadas | https://eloiaa-hub.github.io/Made-rebanadas/ |
 | Ensambles de carpintería | https://eloiaa-hub.github.io/Ensambles-Dossier/ |
 | Made-máticas | https://eloiaa-hub.github.io/Made-maticas/ |
+| Maniquí de Madera 3D | https://eloiaa-hub.github.io/Maniquies/ |
 
 Para editar el portal basta con cambiar `index.html`.
