@@ -59,6 +59,11 @@
   .avisos { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-top: 30px; }
   .aviso { background: var(--panel); border: 1px solid var(--borde); border-radius: 12px; padding: 14px 16px; font-size: 13.5px; color: var(--texto-sec); }
   .aviso b { color: var(--texto); display: block; margin-bottom: 3px; }
+  .desarrollo { display: flex; gap: 12px; align-items: flex-start; margin: 20px 0 0; padding: 12px 16px; border-radius: 12px; border: 1px solid rgba(200,116,26,.45); border-left: 5px solid var(--naranja); background: rgba(200,116,26,.08); font-size: 14px; color: var(--texto); }
+  .desarrollo .ic { font-size: 20px; line-height: 1.2; }
+  .desarrollo b { display: block; margin-bottom: 2px; }
+  .desarrollo p { margin: 0; color: var(--texto-sec); }
+  footer .legal { display: block; margin-top: 6px; font-size: 12px; opacity: .85; }
   .vacio { display: none; text-align: center; color: var(--texto-sec); padding: 30px; }
   .oculto { display: none !important; }
   footer { margin-top: 34px; text-align: center; font-size: 12.5px; color: var(--texto-sec); }
@@ -80,6 +85,14 @@
       <p class="sub">Programas para diseñar muebles en el aula: del boceto al render, al plano de taller y a la CNC · Por Eloi A.A.</p>
     </div>
   </header>
+
+  <div class="desarrollo" role="note">
+    <span class="ic">🚧</span>
+    <div>
+      <b>Programas en desarrollo</b>
+      <p>Son programas educativos hechos para el aula y siguen en desarrollo: pueden tener errores, cambiar de una versión a otra o no estar terminados. Se ofrecen tal cual, sin garantía de ningún tipo. Revisa siempre las medidas y los archivos (planos, DXF, G-code…) antes de usarlos en el taller o en una máquina.</p>
+    </div>
+  </div>
 
   <div class="barra">
     <input class="buscar" id="buscar" type="search" placeholder="Buscar un programa… (render, plano, rebanadas, ensambles, Pitágoras, ergonomía…)" aria-label="Buscar">
@@ -195,7 +208,7 @@
     <div class="aviso"><b>🪵 Para el taller</b>Del diseño en pantalla al plano acotado, al despiece y al archivo para la CNC.</div>
   </div>
 
-  <footer>FusterIApps · © 2026 Eloi A.A.</footer>
+  <footer>FusterIApps · © 2026 Eloi A.A.<span class="legal">Software educativo en desarrollo, ofrecido «tal cual», sin garantía. El uso de los programas y de los archivos que generan es responsabilidad de quien los utiliza.</span></footer>
 </div>
 
 <script>
